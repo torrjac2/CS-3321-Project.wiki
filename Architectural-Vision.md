@@ -1,6 +1,6 @@
 Vision Statement
 
-To succeed in the fast-paced digital world of the 21st Century, we must look to management of our time and resources. The GoList strives to achieve personal management in every facet of life, be it on the go, in a workspace, or at home. We believe that everyone deserves structure in their bustling lives, and the team at GoList aims to offer more for your limited time.  
+Finding or listing a venue can be stressful. VenueGo strives to achieve perfect management of venue rentals to reduce stress and get to the event. We believe that renters deserve a convenient venue rental, and owners a chance to rent. The team at VenueGo aims to offer a premium experience both in and out of the event.  
 
 
 Development Environment
