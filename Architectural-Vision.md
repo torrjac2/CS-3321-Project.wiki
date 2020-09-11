@@ -9,4 +9,7 @@ System Development:
       Language: Java (JDK) 14
       IDE: IntelliJ IDEA EDU
       OS Build: Windows 10
+      UIL: JavaFX
+      Distribution: Online Download
+      
       
