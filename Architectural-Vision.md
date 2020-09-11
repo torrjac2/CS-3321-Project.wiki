@@ -6,10 +6,10 @@ To succeed in the fast-paced digital world of the 21st Century, we must look to 
 Development Environment
 
 System Development:
-      Language: Java (JDK) 14
-      IDE: IntelliJ IDEA EDU
-      OS Build: Windows 10
-      UIL: JavaFX
+      Language: Java (JDK) 14 |
+      IDE: IntelliJ IDEA EDU |
+      OS Build: Windows 10 |
+      UIL: JavaFX 15 |
       Distribution: Online Download
       
       
