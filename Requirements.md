@@ -9,6 +9,6 @@ Functional:
    - Utilize POS or other sales system APIs for payments
    - Report monthly venue sale reports to owner
 
-Non-Functonal: 
+Non-Functional: 
    - Ask guests for a survey response after rental
    - Record and report surveys to owner
