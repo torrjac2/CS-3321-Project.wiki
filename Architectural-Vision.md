@@ -12,4 +12,5 @@ System Development:
       UIL: JavaFX 15 |
       Distribution: Online Download
       
+**? How are you planning on testing? how will you manage the build? missed several of the dev environment requirements**
       
