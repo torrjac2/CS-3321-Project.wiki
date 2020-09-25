@@ -16,3 +16,5 @@ Nov 8 - Nov 20 --- Integration and Refactoring |
 Latitude - 3 Days
 
 DEADLINE November 23, 2020
+
+**Does not address the requirements for the project**
