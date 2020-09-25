@@ -12,3 +12,5 @@ Functional:
 Non-Functional: 
    - Ask guests for a survey response after rental
    - Record and report surveys to owner
+
+**This has nothing to do with the actual project**
