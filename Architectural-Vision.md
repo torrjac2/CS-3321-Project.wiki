@@ -21,5 +21,4 @@ Usability tests are to be ran by a small group of associates outside of the buil
 
 Product will be released via the internet at a download link. Possible alternative product release types will be considered after initial release.   
       
-**? How are you planning on testing? how will you manage the build? missed several of the dev environment requirements**
       
