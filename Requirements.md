@@ -25,6 +25,7 @@ Up to 50 tasks must be able to be recorded per day in a users agenda.
 Unsuccessful login attempts will be recorded. If 3 unsuccessful attempts occur, the administrative user must reassign login credentials to the sub user. If the administrative user fails to login, then they will be prompted to enter an assigned code when the account was initially created to reset the credentials. 
 Users may submit confirmation reports to the system to keep track of successful remind messages.    
 
+Note: All functional and user requirements must be completed by the Testing phase. Non-functional requirements are to be complete by the final deadline. 
 
 
 
