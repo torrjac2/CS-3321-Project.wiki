@@ -17,4 +17,4 @@ Latitude - 3 Days
 
 DEADLINE November 23, 2020
 
-**Does not address the requirements for the project**
+**For project requirements, please see the Requirements wiki page**
