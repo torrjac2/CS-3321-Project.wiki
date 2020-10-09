@@ -1,1 +1,1 @@
-![System Class Diagram](https://lucid.app/publicSegments/view/416e0f9b-6307-42cc-80ef-6410616b3fb3/image.png).
+![System Class Diagram](https://lucid.app/publicSegments/view/416e0f9b-6307-42cc-80ef-6410616b3fb3/image.png)
